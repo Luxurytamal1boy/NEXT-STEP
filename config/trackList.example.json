@@ -1,0 +1,30 @@
+[
+  {
+    "number": 1,
+    "name": "Summer Vibes",
+    "artist": "LUXURISER MUSIC RECORDS L.L.C",
+    "album": "Music Collection 2024",
+    "genre": "Electronic",
+    "duration": "3:45",
+    "year": "2024",
+    "bpm": "128",
+    "key": "C Major",
+    "description": "An uplifting electronic track from LUXURISER MUSIC RECORDS L.L.C",
+    "audioFile": "track001.mp3",
+    "imageFile": "artwork001.png"
+  },
+  {
+    "number": 2,
+    "name": "Night Drive",
+    "artist": "LUXURISER MUSIC RECORDS L.L.C",
+    "album": "Music Collection 2024",
+    "genre": "Synthwave",
+    "duration": "4:12",
+    "year": "2024",
+    "bpm": "120",
+    "key": "A Minor",
+    "description": "A nostalgic synthwave journey from LUXURISER MUSIC RECORDS L.L.C",
+    "audioFile": "track002.mp3",
+    "imageFile": "artwork002.png"
+  }
+]

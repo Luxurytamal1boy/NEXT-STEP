@@ -1,0 +1,66 @@
+{
+  "name": "Track #{{number}}",
+  "symbol": "LUXREC",
+  "description": "{{description}}",
+  "seller_fee_basis_points": 500,
+  "image": "{{imageUrl}}",
+  "animation_url": "{{audioUrl}}",
+  "external_url": "https://luxurisermusic.com/track/{{number}}",
+  "attributes": [
+    {
+      "trait_type": "Label",
+      "value": "LUXURISER MUSIC RECORDS L.L.C"
+    },
+    {
+      "trait_type": "Artist",
+      "value": "{{artist}}"
+    },
+    {
+      "trait_type": "Album",
+      "value": "{{album}}"
+    },
+    {
+      "trait_type": "Genre",
+      "value": "{{genre}}"
+    },
+    {
+      "trait_type": "Duration",
+      "value": "{{duration}}"
+    },
+    {
+      "trait_type": "Release Year",
+      "value": "{{year}}"
+    },
+    {
+      "trait_type": "Track Number",
+      "value": "{{number}}"
+    },
+    {
+      "trait_type": "BPM",
+      "value": "{{bpm}}"
+    },
+    {
+      "trait_type": "Key",
+      "value": "{{key}}"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "{{audioUrl}}",
+        "type": "{{audioType}}"
+      },
+      {
+        "uri": "{{imageUrl}}",
+        "type": "image/png"
+      }
+    ],
+    "category": "audio",
+    "creators": [
+      {
+        "address": "{{creatorAddress}}",
+        "share": 100
+      }
+    ]
+  }
+}

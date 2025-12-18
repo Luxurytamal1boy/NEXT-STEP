@@ -1,0 +1,39 @@
+{
+  "name": "solana-music-nft-minting-luxuriser",
+  "version": "1.0.0",
+  "description": "Solana NFT minting system for LUXURISER MUSIC RECORDS L.L.C - 989 music tracks using Metaplex Candy Machine",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "setup-wallet": "node scripts/setupWallet.js",
+    "generate-metadata": "node scripts/generateMetadata.js",
+    "upload-assets": "node scripts/uploadAssets.js",
+    "create-candy-machine": "node scripts/createCandyMachine.js",
+    "mint-nfts": "node scripts/mintNFTs.js",
+    "verify-collection": "node scripts/verifyCollection.js"
+  },
+  "keywords": [
+    "solana",
+    "nft",
+    "metaplex",
+    "candy-machine",
+    "music",
+    "minting",
+    "luxuriser"
+  ],
+  "author": "LUXURISER MUSIC RECORDS L.L.C",
+  "license": "MIT",
+  "dependencies": {
+    "@metaplex-foundation/js": "^0.20.1",
+    "@metaplex-foundation/mpl-candy-machine": "^6.0.1",
+    "@metaplex-foundation/mpl-token-metadata": "^3.2.1",
+    "@metaplex-foundation/umi": "^0.9.2",
+    "@metaplex-foundation/umi-bundle-defaults": "^0.9.2",
+    "@solana/web3.js": "^1.91.1",
+    "dotenv": "^16.4.5",
+    "bs58": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30"
+  }
+}

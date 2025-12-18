@@ -1,0 +1,27 @@
+{
+  "price": 0.5,
+  "number": 989,
+  "gatekeeper": null,
+  "solTreasuryAccount": null,
+  "splTokenAccount": null,
+  "splToken": null,
+  "goLiveDate": "01 Dec 2024 00:00:00 GMT",
+  "endSettings": null,
+  "whitelistMintSettings": null,
+  "hiddenSettings": null,
+  "storage": "arweave",
+  "ipfsInfuraProjectId": null,
+  "ipfsInfuraSecret": null,
+  "nftStorageKey": null,
+  "awsS3Bucket": null,
+  "retainAuthority": true,
+  "isMutable": true,
+  "symbol": "LUXREC",
+  "sellerFeeBasisPoints": 500,
+  "creators": [
+    {
+      "address": "CREATOR_ADDRESS_HERE",
+      "share": 100
+    }
+  ]
+}
